@@ -1,0 +1,30 @@
+<html>
+    <body>
+        <section>
+            <img class="mySlides" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7CBJorho6YGePkRtqPY5gj9l2RwFyfdqGTNlddvpwwLiN5b6RyrkbjMJo&s=10"
+     style="height:500px;">
+     <img class="mySlides" src="https://static.vecteezy.com/system/resources/thumbnails/049/855/347/small/nature-background-high-resolution-wallpaper-for-a-serene-and-stunning-view-photo.jpg"
+     style="height:500px;">
+        </section>
+        <script>
+            var myIndex = 0;
+            carousel();
+
+
+            function carousel() {
+                var i;
+                var x = document.getElementByClassName("mySlides");
+                for (i = 0; i < x.length; i++) {
+                    x[i].style.display = "none";
+                }
+
+                x[myIndex].style.display = "block";
+                myIndex++;
+                if (myIndex >= x.length) {
+                    myIndex = 0;
+                }
+                setTimeout(carousel, 3000);
+            }
+        </script>
+    </body>
+</html>
